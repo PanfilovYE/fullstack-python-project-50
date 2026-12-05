@@ -1,4 +1,13 @@
-from gendiff.parser import parse_file
+from pathlib import Path
+
+from gendiff.parser import parse
+
+
+def get_file_data(file_path):
+    path = Path(file_path)
+    content = path.read_text(encoding='utf-8')
+    data_format = path.suffix.lstrip('.').lower()
+    return parse(content, data_format)
 
 
 def format_value(value):
@@ -10,8 +19,8 @@ def format_value(value):
 
 
 def generate_diff(file_path1, file_path2, format_name='stylish'):
-    data1 = parse_file(file_path1)
-    data2 = parse_file(file_path2)
+    data1 = get_file_data(file_path1)
+    data2 = get_file_data(file_path2)
 
     keys = sorted(data1.keys() | data2.keys())
     lines = ['{']

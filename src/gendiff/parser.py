@@ -1,7 +1,11 @@
 import json
-from pathlib import Path
+
+import yaml
 
 
-def parse_file(filepath):
-    content = Path(filepath).read_text(encoding='utf-8')
-    return json.loads(content)
+def parse(content, data_format):
+    if data_format == 'json':
+        return json.loads(content)
+    if data_format in ('yml', 'yaml'):
+        return yaml.safe_load(content)
+    raise ValueError(f'Unsupported format: {data_format}')
