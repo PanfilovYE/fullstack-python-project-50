@@ -54,3 +54,7 @@ cd fullstack-python-project-50
 ## Демонстрация работы gendiff (формат plain)
 
 [![asciicast](https://asciinema.org/a/2fwAd82HOcdFHunN.svg)](https://asciinema.org/a/2fwAd82HOcdFHunN)
+
+## Демонстрация работы gendiff (формат json)
+
+[![asciicast](https://asciinema.org/a/5CCxj3BKezDzfyoM.svg)](https://asciinema.org/a/5CCxj3BKezDzfyoM)
