@@ -50,3 +50,7 @@ cd fullstack-python-project-50
 ## Демонстрация работы gendiff (формат stylish для вложенных структур)
 
 [![asciicast](https://asciinema.org/a/ApZvDF6RgiZ0vyNL.svg)](https://asciinema.org/a/ApZvDF6RgiZ0vyNL)
+
+## Демонстрация работы gendiff (формат plain)
+
+[![asciicast](https://asciinema.org/a/2fwAd82HOcdFHunN.svg)](https://asciinema.org/a/2fwAd82HOcdFHunN)

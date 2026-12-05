@@ -39,3 +39,17 @@ def test_nested_yaml_stylish():
     file2 = get_test_data_path('nested_file2.yaml')
     expected = read_file('expected_stylish.txt')
     assert generate_diff(file1, file2, 'stylish') == expected
+
+
+def test_nested_json_plain():
+    file1 = get_test_data_path('nested_file1.json')
+    file2 = get_test_data_path('nested_file2.json')
+    expected = read_file('expected_plain.txt')
+    assert generate_diff(file1, file2, 'plain') == expected
+
+
+def test_nested_yaml_plain():
+    file1 = get_test_data_path('nested_file1.yml')
+    file2 = get_test_data_path('nested_file2.yaml')
+    expected = read_file('expected_plain.txt')
+    assert generate_diff(file1, file2, 'plain') == expected
