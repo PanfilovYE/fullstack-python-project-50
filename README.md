@@ -1,3 +1,5 @@
+[![Python CI](https://github.com)](https://github.com)
+
 # Вычислитель отличий (Python)
 
 [![hexlet-check](https://github.com/PanfilovYE/fullstack-python-project-50/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/PanfilovYE/fullstack-python-project-50/actions)
