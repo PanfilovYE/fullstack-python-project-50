@@ -1,5 +1,7 @@
 import argparse
 
+from gendiff.parser import parse_file
+
 
 def main():
     parser = argparse.ArgumentParser(
@@ -14,7 +16,11 @@ def main():
         default='stylish',
         help='set format of output',
     )
-    parser.parse_args()
+    args = parser.parse_args()
+
+    data1 = parse_file(args.first_file)
+    data2 = parse_file(args.second_file)
+    print(data1, data2)
 
 
 if __name__ == '__main__':
