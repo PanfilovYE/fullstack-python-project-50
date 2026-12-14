@@ -1,7 +1,7 @@
 [project]
 name = "gendiff"
 version = "0.1.0"
-description = "Add your description here"
+description = "Вычислитель отличий: сравнение JSON и YAML файлов, вывод в форматах stylish, plain и json"
 readme = "README.md"
 authors = [
     { name = "PanfilovYE", email = "yepanfilov@gmail.com" }

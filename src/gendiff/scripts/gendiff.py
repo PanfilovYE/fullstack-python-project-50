@@ -18,9 +18,13 @@ def main():
     )
     args = parser.parse_args()
 
-    diff = generate_diff(args.first_file, args.second_file, args.format)
-    print(diff)
+    try:
+        diff = generate_diff(args.first_file, args.second_file, args.format)
+    except FileNotFoundError as error:
+        print(f'Error: {error.strerror}: {error.filename}')
+        raise SystemExit(1) from error
 
+    print(diff)
 
 if __name__ == '__main__':
     main()
